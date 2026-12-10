@@ -11,7 +11,10 @@
 
   <depend>libpcl-all-dev</depend>
   <depend>eigen</depend>
-  <depend>nanoflann</depend>
+
+  <build_depend>libnanoflann-dev</build_depend>
+
+  <build_export_depend>libnanoflann-dev</build_export_depend>
 
   <test_depend>gtest</test_depend>
 
